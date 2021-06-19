@@ -2,7 +2,7 @@
 
 ## **Meetle! Is a Minecraft mod that adds new dimension which is based around dreams, with future updates it will be more noticible.**
 
-**# What does it add?**
+## ** What does it add?**
 
 One mob in the overworld; Meetle (that you need to make a portal igniter)
 
