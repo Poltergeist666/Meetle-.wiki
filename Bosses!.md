@@ -1,6 +1,6 @@
 ### Bosses!
 
-# There is 9 mini-bosses at the moment,
+# There are 9 mini-bosses at the moment,
 # 3 bosses,
 # 1 final boss.
 
