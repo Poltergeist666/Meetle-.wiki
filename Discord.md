@@ -1,0 +1,1 @@
+### My Discord, you can suggest things, report bugs etc. here: https://discord.gg/YthyRs9U7A
