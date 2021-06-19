@@ -10,5 +10,5 @@ To summon a mini boss, you will have to find a dungeon, and find a special block
 
 ### To summon a mini boss, you will have to make a structure like snow golem one, 2 chiseled bricks, 1 summoning block on top.
 
-## In the future, i will add more bosses and mini bosses, but their health bar wont show up like with those bosses i mentioned earlier,
-reason for that? They are not in lore, and only those that are in lore will be "officialy" a boss or mini-boss, but it dosent mean that they will be easier, or will have a worse loot!
+## In the future, i will add more bosses and mini bosses, but their health bar wont show up like with those bosses i mentioned earlier.
+Reason for that? They are not in lore, and only those that are in lore will be "officialy" a boss or mini-boss, but it dosent mean that they will be easier, or will have a worse loot!
